@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Contact form</title>
+  </head>
+  <body>
+    <main>
+      <h2>Contact Us</h2>
+      <form action="">
+        <div class="name">
+          <div class="first">
+            <label for="fn">First Name</label>
+            <input type="text" id="fn" />
+            <label for="fn" class="fnerror hidden"
+              >This field is required</label
+            >
+          </div>
+          <div class="last">
+            <label for="ln">Last Name</label>
+            <input type="text" id="ln" />
+            <label for="ln" class="lnerror hidden"
+              >This field is required</label
+            >
+          </div>
+        </div>
+        <label for="em">Email</label>
+        <input type="email" id="em" />
+        <label for="em" class="emerror hidden">This field is required</label>
+        <h2 class="s">Query Type</h2>
+        <div class="query">
+          <div>
+            <input type="radio" name="check" id="ge" />
+            <label for="ge">General Enquiry</label>
+          </div>
+          <div>
+            <input type="radio" name="check" id="sq" />
+            <label for="sq">Support Request</label>
+          </div>
+        </div>
+        <label class="qerror hidden">Please select a query type</label>
+        <label for="message">Message</label>
+        <textarea name="" id="message" rows="4"></textarea>
+        <label for="message" class="meerror hidden"
+          >This field is required</label
+        >
+        <div class="checkbox">
+          <input type="checkbox" id="chec" />
+          <label for="chec">I consent to being contacted by the team </label
+          ><br />
+          <label for="chec" class="cerror hidden"
+            >To submit this form, please consent to being contacted</label
+          >
+        </div>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+      <div id="toast" class="toast hidden" role="status" aria-live="polite">
+        <p>Thank you! Your message has been sent successfully.</p>
+      </div>
+    </main>
+
+    <div class="attribution">
+      <span>Challenge by</span>
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      <span>Coded by</span>
+      <a
+        href="https://www.frontendmentor.io/profile/Nathan-coder691"
+        target="_blank"
+        >Nathan Bayelign</a
+      >.
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
